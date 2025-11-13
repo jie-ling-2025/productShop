@@ -1,0 +1,25 @@
+h1{
+    color: blue;
+    font-size: 35px;
+}
+p{
+    color: purple;
+    font-size: 20px;
+}
+a{
+    color: red;
+
+}
+a:hover{
+    color:aquamarine;
+    font-size: 30px;
+}
+a:active{
+    color: darkgreen;
+}
+.style1{
+    color: brown;
+}
+.style2{
+    color: palevioletred;
+}
